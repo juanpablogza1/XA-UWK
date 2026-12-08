@@ -609,6 +609,16 @@
   "type": "small_airport",
   "elev": 1300
  },
+ "MX-0139": {
+  "name": "Los Pilares Airport",
+  "city": "Ocampo",
+  "country": "MX",
+  "iata": "",
+  "lat": 28.84771,
+  "lon": -102.635317,
+  "type": "small_airport",
+  "elev": null
+ },
  "MX-0203": {
   "name": "Cedros Airport",
   "city": "Mazapil",
