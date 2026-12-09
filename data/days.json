@@ -4484,5 +4484,10 @@
   "status": "ok",
   "source": "staging-0",
   "points": 1097
+ },
+ "2026-12-08": {
+  "status": "ok",
+  "source": "prod-0",
+  "points": 422
  }
 }
