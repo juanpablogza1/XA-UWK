@@ -4494,5 +4494,9 @@
   "status": "ok",
   "source": "prod-0",
   "points": 459
+ },
+ "2026-12-10": {
+  "status": "none",
+  "source": "prod-0"
  }
 }

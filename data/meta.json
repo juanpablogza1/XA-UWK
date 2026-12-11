@@ -1,5 +1,5 @@
 {
- "updated": 1796899587,
+ "updated": 1796961366,
  "gaps": [
   [
    "2024-01-30",
@@ -72,8 +72,8 @@
  ],
  "source": "adsb.lol (ODbL 1.0)",
  "from": "2023-12-29",
- "to": "2026-12-09",
- "target_from": "2025-12-09",
+ "to": "2026-12-10",
+ "target_from": "2025-12-10",
  "days_ok": 188,
  "days_pending": 0,
  "complete": true,
