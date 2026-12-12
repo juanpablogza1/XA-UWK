@@ -659,6 +659,16 @@
   "type": "small_airport",
   "elev": 6265
  },
+ "MX-0793": {
+  "name": "La Palma Airport",
+  "city": "Melchor Múzquiz",
+  "country": "MX",
+  "iata": "",
+  "lat": 28.538646,
+  "lon": -102.397176,
+  "type": "small_airport",
+  "elev": 4295
+ },
  "MX-1360": {
   "name": "Charcas Airport",
   "city": "Charcas",
