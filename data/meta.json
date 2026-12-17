@@ -1,5 +1,5 @@
 {
- "updated": 1797416407,
+ "updated": 1797470611,
  "gaps": [
   [
    "2024-01-30",
@@ -73,9 +73,9 @@
  "source": "adsb.lol (ODbL 1.0)",
  "from": "2023-12-29",
  "to": "2026-12-15",
- "target_from": "2025-12-15",
+ "target_from": "2025-12-16",
  "days_ok": 189,
- "days_pending": 0,
+ "days_pending": 1,
  "complete": true,
  "flights": 289
 }
