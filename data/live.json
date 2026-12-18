@@ -1,16 +1,12 @@
 {
- "checked": 1797072383,
+ "checked": 1797636705,
  "last": {
-  "t": 1797003866,
-  "lat": 25.85946,
-  "lon": -100.23917,
-  "ground": true,
-  "alt": null,
-  "gs": 0,
-  "trk": 124,
-  "historic": true,
-  "ap": "MMAN",
-  "apName": "Del Norte International Airport",
-  "apCity": "Monterrey"
+  "t": 1797636702,
+  "lat": 28.516388,
+  "lon": -98.860632,
+  "ground": false,
+  "alt": 19000,
+  "gs": 261.2,
+  "trk": 27.84
  }
 }
