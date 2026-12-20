@@ -4533,7 +4533,8 @@
   "source": "prod-0"
  },
  "2026-12-19": {
-  "status": "pending",
-  "checked": 1797727486
+  "status": "ok",
+  "source": "staging-0",
+  "points": 3618
  }
 }

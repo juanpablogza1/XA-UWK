@@ -359,36 +359,6 @@
   "type": "large_airport",
   "elev": 108
  },
- "MMCV": {
-  "name": "General Pedro Jose Mendez International Airport",
-  "city": "Ciudad Victoria",
-  "country": "MX",
-  "iata": "CVM",
-  "lat": 23.7033,
-  "lon": -98.956497,
-  "type": "medium_airport",
-  "elev": 761
- },
- "MMCY": {
-  "name": "Captain Rogelio Castillo National Airport",
-  "city": "Celaya",
-  "country": "MX",
-  "iata": "CYW",
-  "lat": 20.545998,
-  "lon": -100.886539,
-  "type": "medium_airport",
-  "elev": 5709
- },
- "MMDM": {
-  "name": "Ciudad Mante Los Huastecas National Airport",
-  "city": "Ciudad Mante",
-  "country": "MX",
-  "iata": "MMC",
-  "lat": 22.738957,
-  "lon": -99.018516,
-  "type": "small_airport",
-  "elev": 341
- },
  "MMDO": {
   "name": "General Guadalupe Victoria International Airport",
   "city": "Durango",
@@ -408,16 +378,6 @@
   "lon": -104.842472,
   "type": "medium_airport",
   "elev": 3020
- },
- "MMGL": {
-  "name": "Guadalajara International Airport",
-  "city": "Guadalajara",
-  "country": "MX",
-  "iata": "GDL",
-  "lat": 20.523342,
-  "lon": -103.310108,
-  "type": "large_airport",
-  "elev": 5016
  },
  "MMIO": {
   "name": "Plan de Guadalupe International Airport",
@@ -509,16 +469,6 @@
   "type": "medium_airport",
   "elev": 484
  },
- "MMOO": {
-  "name": "Francisco Primo de Verdad y Ramos Airport",
-  "city": "Lagos de Moreno",
-  "country": "MX",
-  "iata": "LOM",
-  "lat": 21.258983,
-  "lon": -101.943758,
-  "type": "small_airport",
-  "elev": 6227
- },
  "MMPB": {
   "name": "Hermanos Serdán International Airport",
   "city": "Puebla",
@@ -528,6 +478,16 @@
   "lon": -98.371582,
   "type": "large_airport",
   "elev": 7361
+ },
+ "MMPR": {
+  "name": "Puerto Vallarta International Airport",
+  "city": "Puerto Vallarta",
+  "country": "MX",
+  "iata": "PVR",
+  "lat": 20.679913,
+  "lon": -105.254391,
+  "type": "large_airport",
+  "elev": 23
  },
  "MMQT": {
   "name": "Querétaro Intercontinental Airport",
@@ -629,16 +589,6 @@
   "type": "small_airport",
   "elev": 5551
  },
- "MX-0225": {
-  "name": "Palula Airport",
-  "city": "Real del Catorce",
-  "country": "MX",
-  "iata": "",
-  "lat": 23.809294,
-  "lon": -101.408446,
-  "type": "small_airport",
-  "elev": 7070
- },
  "MX-0231": {
   "name": "Santa Ana de Vanegas Airport",
   "city": "Vanegas",
@@ -668,16 +618,6 @@
   "lon": -102.397176,
   "type": "small_airport",
   "elev": 4295
- },
- "MX-1360": {
-  "name": "Charcas Airport",
-  "city": "Charcas",
-  "country": "MX",
-  "iata": "",
-  "lat": 23.14738,
-  "lon": -101.12137,
-  "type": "small_airport",
-  "elev": null
  },
  "MX-1540": {
   "name": "San Marcos del Tapado Airfield",
