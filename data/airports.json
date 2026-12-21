@@ -369,16 +369,6 @@
   "type": "medium_airport",
   "elev": 6104
  },
- "MMEP": {
-  "name": "Amado Nervo National Airport",
-  "city": "Tepic",
-  "country": "MX",
-  "iata": "TPQ",
-  "lat": 21.419833,
-  "lon": -104.842472,
-  "type": "medium_airport",
-  "elev": 3020
- },
  "MMIO": {
   "name": "Plan de Guadalupe International Airport",
   "city": "Saltillo",
