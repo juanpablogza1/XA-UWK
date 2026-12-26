@@ -169,6 +169,16 @@
   "type": "medium_airport",
   "elev": 36
  },
+ "KIAH": {
+  "name": "George Bush Intercontinental Airport",
+  "city": "Houston",
+  "country": "US",
+  "iata": "IAH",
+  "lat": 29.9844,
+  "lon": -95.3414,
+  "type": "large_airport",
+  "elev": 97
+ },
  "KLHB": {
   "name": "Hearne Municipal Airport",
   "city": "Hearne",

@@ -4561,7 +4561,8 @@
   "source": "staging-0"
  },
  "2026-12-25": {
-  "status": "pending",
-  "checked": 1798245575
+  "status": "ok",
+  "source": "staging-0",
+  "points": 1795
  }
 }
