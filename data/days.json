@@ -4579,7 +4579,7 @@
   "points": 912
  },
  "2026-12-29": {
-  "status": "pending",
-  "checked": 1798598665
+  "status": "none",
+  "source": "staging-0"
  }
 }
